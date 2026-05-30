@@ -1,0 +1,39 @@
+{
+  "rootAddress": "0x1111111111111111111111111111111111111111",
+  "rootLabel": "USDC LP 0x1111…1111",
+  "rootType": "lp_pool",
+  "rootTvlWei": "1200000000000000000000",
+  "rootTvlFormatted": "1200000000000000000000",
+  "totalDependencies": 6,
+  "contagionScore": 7.4,
+  "estimatedCascadeLossWei": "3400000000000000000000",
+  "estimatedCascadeLossFormatted": "3400000000000000000000",
+  "blocksUntilFirstBreach": 1,
+  "secondsUntilFirstBreach": 2,
+  "riskRankedNodes": [
+    {
+      "address": "0x2222222222222222222222222222222222222222",
+      "label": "0x2222…2222",
+      "type": "lending",
+      "riskLevel": "CRITICAL",
+      "riskScore": 10,
+      "estimatedLossWei": "1400000000000000000000",
+      "estimatedLossFormatted": "1400000000000000000000",
+      "breachCondition": "utilization >= 95%",
+      "blocksUntilBreach": 1
+    }
+  ],
+  "criticalPaths": [
+    [
+      "USDC LP 0x1111…1111 (0x1111111111111111111111111111111111111111)",
+      "0x2222…2222 (0x2222222222222222222222222222222222222222)"
+    ]
+  ],
+  "suggestedActions": [
+    "Exit all positions in 0x2222222222222222222222222222222222222222 immediately"
+  ],
+  "networkName": "atlantic-testnet",
+  "blockNumber": 12345678,
+  "timestamp": 1730000000,
+  "truncated": false
+}

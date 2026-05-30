@@ -1,0 +1,23 @@
+{
+  "name": "contagion-tracer",
+  "version": "1.0.0",
+  "description": "Cross-protocol DeFi exploit cascade simulator — Pharos Agent Center Skill",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "npx tsx src/index.ts",
+    "trace": "npx tsx src/index.ts"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
