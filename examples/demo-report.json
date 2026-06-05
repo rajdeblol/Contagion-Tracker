@@ -1,0 +1,92 @@
+{
+  "rootAddress": "0x1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b",
+  "rootLabel": "Pharos Lending Pool",
+  "rootType": "lending",
+  "rootTvlWei": "2400000000000000000000000",
+  "rootTvlFormatted": "2,400,000 PHRS",
+  "totalDependencies": 4,
+  "heuristicRiskScore": 7.6,
+  "heuristicCascadeExposureWei": "1560000000000000000000000",
+  "heuristicCascadeExposureFormatted": "1,560,000 PHRS",
+  "blocksUntilFirstBreach": 6,
+  "secondsUntilFirstBreach": 12,
+  "riskRankedNodes": [
+    {
+      "address": "0x9f8e7d6c5b4a3928171615141312111009080706",
+      "label": "Lending Market [util:94%]",
+      "type": "lending",
+      "riskLevel": "CRITICAL",
+      "riskScore": 10,
+      "estimatedLossWei": "960000000000000000000000",
+      "estimatedLossFormatted": "960,000 PHRS",
+      "breachCondition": "Utilization hits 97% after shock → mass liquidation cascade",
+      "blocksUntilBreach": 6
+    },
+    {
+      "address": "0x2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b",
+      "label": "LP Pool WETH/WPHRS",
+      "type": "lp_pool",
+      "riskLevel": "HIGH",
+      "riskScore": 8,
+      "estimatedLossWei": "480000000000000000000000",
+      "estimatedLossFormatted": "480,000 PHRS",
+      "breachCondition": "70% reserve drain → impermanent loss cascade",
+      "blocksUntilBreach": 14
+    },
+    {
+      "address": "0x3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d",
+      "label": "Oracle ETH/USD",
+      "type": "oracle",
+      "riskLevel": "MEDIUM",
+      "riskScore": 5,
+      "estimatedLossWei": "0",
+      "estimatedLossFormatted": "0 PHRS",
+      "breachCondition": "Oracle last updated 9 min ago — price deviation risk on shock",
+      "blocksUntilBreach": 180
+    },
+    {
+      "address": "0x4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e",
+      "label": "Pharos Bridge",
+      "type": "bridge",
+      "riskLevel": "MEDIUM",
+      "riskScore": 5,
+      "estimatedLossWei": "120000000000000000000000",
+      "estimatedLossFormatted": "120,000 PHRS",
+      "breachCondition": "Bridge collateral devalued by 70% after root exploit",
+      "blocksUntilBreach": 28
+    }
+  ],
+  "scoreBreakdown": [],
+  "confidence": {
+    "level": "HIGH",
+    "explanation": "Synthetic demonstration data with complete dependency coverage.",
+    "nodeCount": 5,
+    "inferredNodeCount": 0,
+    "inferredNodeRatio": 0,
+    "sparseGraph": false
+  },
+  "criticalPaths": [
+    [
+      "0x1a2b...9a0b",
+      "0x9f8e...0706"
+    ],
+    [
+      "0x1a2b...9a0b",
+      "0x2a3b...0a1b",
+      "0x9f8e...0706"
+    ]
+  ],
+  "suggestedActions": [
+    "Exit all positions in Lending Market 0x9f8e...0706 immediately",
+    "Remove liquidity from LP Pool WETH/WPHRS 0x2a3b...0a1b",
+    "Unwind bridge collateral positions at Pharos Bridge 0x4d5e...d3e",
+    "Monitor Oracle ETH/USD 0x3c4d...c2d — stale price risk"
+  ],
+  "invalidAddressesSkipped": 0,
+  "nodesWithoutBytecode": 0,
+  "crawlWarnings": [],
+  "networkName": "atlantic-testnet",
+  "blockNumber": 23580000,
+  "timestamp": 1780000000,
+  "truncated": false
+}

@@ -21,16 +21,17 @@ requires:
 ## Prerequisites
 1. Check + install Foundry:
 ```bash
-   which cast || (curl -L https://foundry.paradigm.xyz | bash && source ~/.zshenv && foundryup)
+which cast || (curl -L https://foundry.paradigm.xyz | bash && source ~/.zshenv && foundryup)
+cast --version
 ```
 2. Install Node deps:
 ```bash
-   npm install
+npm install
 ```
 
 ## How to Run
 
-Read RPC from assets/networks.json. Default: atlantic-testnet.
+Read RPC from `assets/networks.json`. Default: `atlantic-testnet`.
 
 ```bash
 RPC_URL=$(jq -r '.networks[] | select(.name=="atlantic-testnet") | .rpcUrl' assets/networks.json)
@@ -46,7 +47,8 @@ npx tsx src/index.ts --address <CONTRACT_ADDRESS> --rpc $RPC_URL
 ## Error Handling
 | Error | Action |
 |-------|--------|
-| No bytecode at address | Skip — EOA |
-| RPC timeout | Retry 3x with backoff, mark UNKNOWN |
+| No bytecode at root address | Stop immediately |
+| No bytecode at downstream address | Warn and continue |
+| RPC timeout | Retry 3x with backoff, then fail |
 | Graph > 50 nodes | Truncate, warn user |
-| cast not found | Run prerequisite install |
+| cast not found | Install Foundry first |

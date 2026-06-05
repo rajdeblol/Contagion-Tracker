@@ -1,0 +1,44 @@
+{
+  "rootAddress": "0x7d211f77525ea39a0592794f793cc1036eeaccd5",
+  "rootLabel": "WETH 0x7d21…ccd5",
+  "rootType": "token",
+  "rootTvlWei": "101200185616064023601553385",
+  "rootTvlFormatted": "101200185616064023601553385",
+  "totalDependencies": 0,
+  "heuristicRiskScore": 0,
+  "heuristicCascadeExposureWei": "0",
+  "heuristicCascadeExposureFormatted": "0",
+  "blocksUntilFirstBreach": 0,
+  "secondsUntilFirstBreach": 0,
+  "riskRankedNodes": [
+    {
+      "address": "0x7d211f77525ea39a0592794f793cc1036eeaccd5",
+      "label": "WETH 0x7d21…ccd5",
+      "type": "token",
+      "riskLevel": "LOW",
+      "riskScore": 3,
+      "estimatedLossWei": "0",
+      "estimatedLossFormatted": "0",
+      "breachCondition": "token ecosystem stress > 70%",
+      "blocksUntilBreach": 0
+    }
+  ],
+  "scoreBreakdown": [],
+  "confidence": {
+    "level": "LOW",
+    "explanation": "The graph is sparse (0 dependencies across 1 nodes), so confidence is low.",
+    "nodeCount": 1,
+    "inferredNodeCount": 0,
+    "inferredNodeRatio": 0,
+    "sparseGraph": true
+  },
+  "criticalPaths": [],
+  "suggestedActions": [],
+  "invalidAddressesSkipped": 1,
+  "nodesWithoutBytecode": 0,
+  "crawlWarnings": [],
+  "networkName": "atlantic-testnet",
+  "blockNumber": 23579402,
+  "timestamp": 1780693255,
+  "truncated": false
+}

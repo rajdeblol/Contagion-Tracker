@@ -5,9 +5,9 @@
   "rootTvlWei": "1200000000000000000000",
   "rootTvlFormatted": "1200000000000000000000",
   "totalDependencies": 6,
-  "contagionScore": 7.4,
-  "estimatedCascadeLossWei": "3400000000000000000000",
-  "estimatedCascadeLossFormatted": "3400000000000000000000",
+  "heuristicRiskScore": 7.4,
+  "heuristicCascadeExposureWei": "3400000000000000000000",
+  "heuristicCascadeExposureFormatted": "3400000000000000000000",
   "blocksUntilFirstBreach": 1,
   "secondsUntilFirstBreach": 2,
   "riskRankedNodes": [
@@ -23,6 +23,25 @@
       "blocksUntilBreach": 1
     }
   ],
+  "scoreBreakdown": [
+    {
+      "reason": "oracle dependency",
+      "contribution": 2,
+      "node": {
+        "address": "0x2222222222222222222222222222222222222222",
+        "label": "0x2222…2222",
+        "type": "lending"
+      }
+    }
+  ],
+  "confidence": {
+    "level": "MEDIUM",
+    "explanation": "Inferred nodes are in the 20-50% range (33%), so confidence is medium.",
+    "nodeCount": 7,
+    "inferredNodeCount": 2,
+    "inferredNodeRatio": 0.2857142857142857,
+    "sparseGraph": false
+  },
   "criticalPaths": [
     [
       "USDC LP 0x1111…1111 (0x1111111111111111111111111111111111111111)",

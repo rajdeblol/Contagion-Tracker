@@ -5,8 +5,10 @@
   "type": "module",
   "scripts": {
     "build": "tsc",
+    "demo": "npx tsx src/demo.ts",
     "start": "npx tsx src/index.ts",
-    "trace": "npx tsx src/index.ts"
+    "trace": "npx tsx src/index.ts",
+    "test": "node --import tsx --test test/*.test.ts"
   },
   "dependencies": {
     "viem": "^2.21.0"

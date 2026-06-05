@@ -1,0 +1,134 @@
+{
+  "rootAddress": "0x838800b758277cc111b2d48ab01e5e164f8e9471",
+  "rootLabel": "WPHRS 0x8388…9471",
+  "rootType": "token",
+  "rootTvlWei": "151024274208296884925562187",
+  "rootTvlFormatted": "151024274208296884925562187",
+  "totalDependencies": 4,
+  "heuristicRiskScore": 5,
+  "heuristicCascadeExposureWei": "0",
+  "heuristicCascadeExposureFormatted": "0",
+  "blocksUntilFirstBreach": 0,
+  "secondsUntilFirstBreach": 0,
+  "riskRankedNodes": [
+    {
+      "address": "0x838800b758277cc111b2d48ab01e5e164f8e9471",
+      "label": "WPHRS 0x8388…9471",
+      "type": "token",
+      "riskLevel": "LOW",
+      "riskScore": 3,
+      "estimatedLossWei": "0",
+      "estimatedLossFormatted": "0",
+      "breachCondition": "token ecosystem stress > 70%",
+      "blocksUntilBreach": 0
+    },
+    {
+      "address": "0xe0be08c77f415f577a1b3a9ad7a1df1479564ec8",
+      "label": "Ecosystem Peer Token (0xe0be…4ec8)",
+      "type": "token",
+      "riskLevel": "LOW",
+      "riskScore": 2,
+      "estimatedLossWei": "0",
+      "estimatedLossFormatted": "0",
+      "breachCondition": "token ecosystem stress <= 70%",
+      "blocksUntilBreach": 0
+    },
+    {
+      "address": "0xe7e84b8b4f39c507499c40b4ac199b050e2882d5",
+      "label": "Ecosystem Peer Token (0xe7e8…82d5)",
+      "type": "token",
+      "riskLevel": "LOW",
+      "riskScore": 2,
+      "estimatedLossWei": "0",
+      "estimatedLossFormatted": "0",
+      "breachCondition": "token ecosystem stress <= 70%",
+      "blocksUntilBreach": 0
+    },
+    {
+      "address": "0x0c64f03eea5c30946d5c55b4b532d08ad74638a4",
+      "label": "Ecosystem Peer Token (0x0c64…38a4)",
+      "type": "token",
+      "riskLevel": "LOW",
+      "riskScore": 2,
+      "estimatedLossWei": "0",
+      "estimatedLossFormatted": "0",
+      "breachCondition": "token ecosystem stress <= 70%",
+      "blocksUntilBreach": 0
+    },
+    {
+      "address": "0x7d211f77525ea39a0592794f793cc1036eeaccd5",
+      "label": "Ecosystem Peer Token (0x7d21…ccd5)",
+      "type": "token",
+      "riskLevel": "LOW",
+      "riskScore": 2,
+      "estimatedLossWei": "0",
+      "estimatedLossFormatted": "0",
+      "breachCondition": "token ecosystem stress <= 70%",
+      "blocksUntilBreach": 0
+    }
+  ],
+  "scoreBreakdown": [
+    {
+      "reason": "token dependency",
+      "contribution": 1,
+      "node": {
+        "address": "0x838800b758277cc111b2d48ab01e5e164f8e9471",
+        "label": "WPHRS 0x8388…9471",
+        "type": "token"
+      }
+    },
+    {
+      "reason": "token dependency",
+      "contribution": 1,
+      "node": {
+        "address": "0xe0be08c77f415f577a1b3a9ad7a1df1479564ec8",
+        "label": "Ecosystem Peer Token (0xe0be…4ec8)",
+        "type": "token"
+      }
+    },
+    {
+      "reason": "token dependency",
+      "contribution": 1,
+      "node": {
+        "address": "0xe7e84b8b4f39c507499c40b4ac199b050e2882d5",
+        "label": "Ecosystem Peer Token (0xe7e8…82d5)",
+        "type": "token"
+      }
+    },
+    {
+      "reason": "token dependency",
+      "contribution": 1,
+      "node": {
+        "address": "0x0c64f03eea5c30946d5c55b4b532d08ad74638a4",
+        "label": "Ecosystem Peer Token (0x0c64…38a4)",
+        "type": "token"
+      }
+    },
+    {
+      "reason": "token dependency",
+      "contribution": 1,
+      "node": {
+        "address": "0x7d211f77525ea39a0592794f793cc1036eeaccd5",
+        "label": "Ecosystem Peer Token (0x7d21…ccd5)",
+        "type": "token"
+      }
+    }
+  ],
+  "confidence": {
+    "level": "HIGH",
+    "explanation": "Only 0% of nodes are inferred, so the graph is high confidence.",
+    "nodeCount": 5,
+    "inferredNodeCount": 0,
+    "inferredNodeRatio": 0,
+    "sparseGraph": false
+  },
+  "criticalPaths": [],
+  "suggestedActions": [],
+  "invalidAddressesSkipped": 1,
+  "nodesWithoutBytecode": 0,
+  "crawlWarnings": [],
+  "networkName": "atlantic-testnet",
+  "blockNumber": 23580134,
+  "timestamp": 1780694337,
+  "truncated": false
+}
